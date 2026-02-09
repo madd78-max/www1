@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Empresaa';
+$page_title = 'Empresa';
 $page_description = 'Conoce Jardinería Valencia. Más de 15 años de experiencia en diseño, creación y mantenimiento de jardines en Valencia. Descubre nuestra historia, valores y equipo.';
 $current_page = 'empresa';
 include 'components/header.php';
