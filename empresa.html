@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa | Jardinería Valencia</title>
+    <meta name="description" content="Conoce Jardinería Valencia. Más de 15 años de experiencia en diseño, creación y mantenimiento de jardines en Valencia. Descubre nuestra historia, valores y equipo.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-info">
+                    <span><i class="fas fa-phone"></i> +34 960 123 456</span>
+                    <span><i class="fas fa-envelope"></i> info@jardineriavalencia.es</span>
+                </div>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <div class="logo-text">
+                        <span class="logo-main">Jardinería</span>
+                        <span class="logo-sub">Valencia</span>
+                    </div>
+                </a>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <button class="mobile-menu-toggle" aria-label="Menú" onclick="toggleMobileMenu()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="empresa.html" class="active">Empresa</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">
+                                Servicios <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">Diseño de Jardines</a></li>
+                                <li><a href="#">Mantenimiento</a></li>
+                                <li><a href="#">Poda y Tala</a></li>
+                                <li><a href="#">Riegos</a></li>
+                                <li><a href="#">Jardines Verticales</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="proyectos.html">Proyectos</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <!-- CTA Button -->
+                <a href="#contacto" class="btn btn-primary header-cta">
+                    <i class="fas fa-calendar-check"></i>
+                    Presupuesto
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="page-title">Nuestra Empresa</h1>
+                <nav class="page-breadcrumb">
+                    <a href="index.html">Inicio</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Empresa</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Company Section -->
+    <section class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-image-main">
+                        <img src="images/hero-garden.jpg" alt="Jardín diseñado por Jardinería Valencia">
+                    </div>
+                    <div class="about-image-secondary">
+                        <img src="images/about-main.jpg" alt="Equipo de jardineros trabajando">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">Quiénes Somos</span>
+                    <h2 class="section-title">Expertos en jardinería y paisajismo</h2>
+                    <p>
+                        Jardinería Valencia nació en 2008 con una misión clara: transformar los espacios exteriores de nuestros clientes en auténticos oasis de naturaleza, belleza y bienestar. Desde entonces, hemos crecido hasta convertirnos en una de las empresas de jardinería más reconocidas de Valencia y provincia.
+                    </p>
+                    <p>
+                        Nuestro equipo está formado por profesionales apasionados por la jardinería, con formación específica en paisajismo, horticultura y diseño de jardines. Combinamos creatividad, conocimiento técnico y respeto por el medio ambiente en cada proyecto que emprendemos.
+                    </p>
+                    <p>
+                        Nos especializamos en el diseño, creación y mantenimiento de jardines para hogares, empresas, comunidades de vecinos y espacios públicos. Cada proyecto es único para nosotros, y trabajamos codo a codo con nuestros clientes para hacer realidad su visión.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>15+ años de experiencia</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>500+ proyectos completados</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Equipo de 12 profesionales</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% clientes satisfechos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Timeline -->
+    <section class="section" style="background-color: var(--color-gray-100);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nuestra Historia</span>
+                <h2 class="section-title">Un recorrido de 15 años</h2>
+                <p class="section-description">
+                    Desde nuestros humildes comienzos hasta convertirnos en referentes de la jardinería en Valencia.
+                </p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2008</div>
+                        <h3 class="timeline-title">Los Inicios</h3>
+                        <p class="timeline-text">
+                            Antonio Martínez funda Jardinería Valencia con una camioneta, unas pocas herramientas y mucha ilusión. Comenzamos ofreciendo servicios de mantenimiento a vecinos de Valencia.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2012</div>
+                        <h3 class="timeline-title">Primer Gran Proyecto</h3>
+                        <p class="timeline-text">
+                            Diseñamos e instalamos los jardines de una urbanización completa en La Eliana. Este proyecto nos abrió las puertas al mundo del paisajismo profesional.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2015</div>
+                        <h3 class="timeline-title">Expansión del Equipo</h3>
+                        <p class="timeline-text">
+                            Creamos nuestro departamento de diseño de jardines, incorporando arquitectos paisajistas y ampliando nuestra capacidad para proyectos más ambiciosos.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2018</div>
+                        <h3 class="timeline-title">Certificación ISO</h3>
+                        <p class="timeline-text">
+                            Obtenemos la certificación ISO 9001 de calidad y la ISO 14001 de gestión medioambiental, consolidando nuestro compromiso con la excelencia.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Líderes en Valencia</h3>
+                        <p class="timeline-text">
+                            Con más de 500 proyectos completados y un equipo de 12 profesionales, somos referentes en jardinería y paisajismo en la Comunidad Valenciana.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section values-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nuestros Valores</span>
+                <h2 class="section-title">Los pilares de nuestra empresa</h2>
+                <p class="section-description">
+                    Estos son los principios que guían nuestro trabajo diario y nos definen como empresa.
+                </p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="value-title">Pasión</h3>
+                    <p class="value-description">
+                        Amamos la naturaleza y lo que hacemos. Cada jardín es una obra de arte que cuidamos con dedicación y cariño.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="value-title">Calidad</h3>
+                    <p class="value-description">
+                        No comprometemos la calidad. Utilizamos las mejores plantas, materiales y técnicas para resultados excepcionales.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="value-title">Compromiso</h3>
+                    <p class="value-description">
+                        Cumplimos lo prometido. Plazos, presupuestos y expectativas: nuestra palabra es nuestra garantía.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="value-title">Sostenibilidad</h3>
+                    <p class="value-description">
+                        Respetamos el medio ambiente. Promovemos prácticas sostenibles y utilizamos productos eco-friendly.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="value-title">Innovación</h3>
+                    <p class="value-description">
+                        Estamos al día de las últimas tendencias y técnicas en jardinería para ofrecer soluciones creativas.
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="value-title">Trabajo en Equipo</h3>
+                    <p class="value-description">
+                        Colaboración interna y con nuestros clientes. Juntos conseguimos los mejores resultados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section" style="background-color: var(--color-gray-100);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nuestro Equipo</span>
+                <h2 class="section-title">Profesionales apasionados</h2>
+                <p class="section-description">
+                    Conoce a las personas que hacen posible que tu jardín sea extraordinario.
+                </p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="images/team-1.jpg" alt="Antonio Martínez" class="team-image">
+                    <div class="team-info">
+                        <h3 class="team-name">Antonio Martínez</h3>
+                        <p class="team-role">Fundador & Director</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <img src="images/team-2.jpg" alt="Elena Ruiz" class="team-image">
+                    <div class="team-info">
+                        <h3 class="team-name">Elena Ruiz</h3>
+                        <p class="team-role">Directora de Diseño</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <img src="images/team-3.jpg" alt="Miguel Sánchez" class="team-image">
+                    <div class="team-info">
+                        <h3 class="team-name">Miguel Sánchez</h3>
+                        <p class="team-role">Jefe de Operaciones</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <img src="images/team-4.jpg" alt="Carmen López" class="team-image">
+                    <div class="team-info">
+                        <h3 class="team-name">Carmen López</h3>
+                        <p class="team-role">Arquitecta Paisajista</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Certificaciones</span>
+                <h2 class="section-title">Reconocimientos que avalan nuestra calidad</h2>
+                <p class="section-description">
+                    Cumplimos con los más altos estándares de calidad y respeto medioambiental.
+                </p>
+            </div>
+            
+            <div class="certifications">
+                <div class="certification-item">
+                    <div class="certification-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="certification-title">ISO 9001</h3>
+                    <p>Calidad</p>
+                </div>
+                
+                <div class="certification-item">
+                    <div class="certification-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="certification-title">ISO 14001</h3>
+                    <p>Medioambiente</p>
+                </div>
+                
+                <div class="certification-item">
+                    <div class="certification-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="certification-title">AEJ</h3>
+                    <p>Asociación Española de Jardinería</p>
+                </div>
+                
+                <div class="certification-item">
+                    <div class="certification-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="certification-title">Seguro RC</h3>
+                    <p>Responsabilidad Civil</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section values-section">
+        <div class="container">
+            <div class="hero-stats" style="justify-content: center; border-top: none; margin-top: 0; padding-top: 0;">
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-target="500">500+</div>
+                    <div class="hero-stat-label">Proyectos Completados</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-target="15">15+</div>
+                    <div class="hero-stat-label">Años de Experiencia</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-target="350">350+</div>
+                    <div class="hero-stat-label">Clientes Satisfechos</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-target="12">12</div>
+                    <div class="hero-stat-label">Profesionales</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contacto">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Quieres conocernos mejor?</h2>
+                <p class="cta-description">
+                    Estaremos encantados de recibirte en nuestras instalaciones y mostrarte nuestros proyectos. Contáctanos y concertaremos una visita.
+                </p>
+                <div class="cta-buttons">
+                    <a href="tel:+34960123456" class="btn btn-white btn-lg">
+                        <i class="fas fa-phone"></i>
+                        Llamar Ahora
+                    </a>
+                    <a href="mailto:info@jardineriavalencia.es" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i>
+                        Enviar Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Company Info -->
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <span class="logo-icon">🌿</span>
+                            <div class="logo-text">
+                                <span class="logo-main">Jardinería</span>
+                                <span class="logo-sub">Valencia</span>
+                            </div>
+                        </a>
+                        <p>Somos expertos en jardinería y paisajismo en Valencia. Transformamos espacios exteriores en oasis de naturaleza y belleza.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h4>Enlaces Rápidos</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                            <li><a href="empresa.html"><i class="fas fa-chevron-right"></i> Empresa</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Servicios</a></li>
+                            <li><a href="proyectos.html"><i class="fas fa-chevron-right"></i> Proyectos</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="footer-col">
+                        <h4>Nuestros Servicios</h4>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Diseño de Jardines</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Mantenimiento</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Poda y Tala</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Sistemas de Riego</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Jardines Verticales</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-col footer-contact">
+                        <h4>Contacto</h4>
+                        <ul class="contact-list">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>C/ de la Jardinería, 23<br>46001 Valencia, España</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+34960123456">+34 960 123 456</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:info@jardineriavalencia.es">info@jardineriavalencia.es</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Lun - Vie: 8:00 - 18:00</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Jardinería Valencia. Todos los derechos reservados.</p>
+                    <div class="footer-legal">
+                        <a href="#">Política de Privacidad</a>
+                        <a href="#">Aviso Legal</a>
+                        <a href="#">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/34960123456" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
